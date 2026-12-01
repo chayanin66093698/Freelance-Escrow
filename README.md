@@ -28,7 +28,7 @@
 - Website (GitHub Pages): https://chayanin66093698.github.io/Freelance-Escrow/
 - Repository: https://github.com/chayanin66093698/Freelance-Escrow
 - Blockchain Explorer: https://sepolia.etherscan.io/
-- Smart Contract Address: `ระบุ Contract Address ที่ Deploy จาก Remix`
+- Smart Contract Address: 0x3899C82307B633970389f2faf085a464f4b837E5
 
 ## How to Use
 1. เปิดเว็บไซต์และเชื่อมต่อ MetaMask
